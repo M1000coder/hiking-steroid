@@ -1,0 +1,210 @@
+[
+ {
+  "name": "Hiking time (Naismith)",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Distance (km)",
+    "default": 14.0
+   },
+   {
+    "label": "Ascent (m)",
+    "default": 650.0
+   },
+   {
+    "label": "Flat pace (km/h)",
+    "default": 5.0
+   }
+  ],
+  "expr": "a/c+b/600"
+ },
+ {
+  "name": "Average pace",
+  "unit": "km/h",
+  "fields": [
+   {
+    "label": "Distance (km)",
+    "default": 14.0
+   },
+   {
+    "label": "Time (h)",
+    "default": 3.9
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Climb rate",
+  "unit": "m/hour",
+  "fields": [
+   {
+    "label": "Ascent (m)",
+    "default": 650.0
+   },
+   {
+    "label": "Climbing time (h)",
+    "default": 2.2
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Water to carry",
+  "unit": "litres",
+  "fields": [
+   {
+    "label": "Hours hiking",
+    "default": 4.5
+   },
+   {
+    "label": "Water per hour (litres)",
+    "default": 0.5
+   },
+   {
+    "label": "Safety reserve (litres)",
+    "default": 0.5
+   }
+  ],
+  "expr": "a*b+c"
+ },
+ {
+  "name": "Calories burned guide",
+  "unit": "kcal",
+  "fields": [
+   {
+    "label": "Body+pack weight (kg)",
+    "default": 82.0
+   },
+   {
+    "label": "Distance (km)",
+    "default": 14.0
+   },
+   {
+    "label": "Ascent (m)",
+    "default": 650.0
+   }
+  ],
+  "expr": "a*b*0.75+c*0.35"
+ },
+ {
+  "name": "Pack weight share",
+  "unit": "% of body weight",
+  "fields": [
+   {
+    "label": "Pack (kg)",
+    "default": 9.0
+   },
+   {
+    "label": "Body weight (kg)",
+    "default": 74.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Daylight margin",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Daylight left (h)",
+    "default": 7.0
+   },
+   {
+    "label": "Planned hike (h)",
+    "default": 4.5
+   },
+   {
+    "label": "Safety margin (h)",
+    "default": 1.0
+   }
+  ],
+  "expr": "a-b-c"
+ },
+ {
+  "name": "Descent time guide",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Descent (m)",
+    "default": 650.0
+   },
+   {
+    "label": "Descent rate (m/h)",
+    "default": 500.0
+   },
+   {
+    "label": "Distance down (km)",
+    "default": 6.0
+   },
+   {
+    "label": "Downhill pace (km/h)",
+    "default": 5.0
+   }
+  ],
+  "expr": "a/b+c/d"
+ },
+ {
+  "name": "Steps for distance",
+  "unit": "steps",
+  "fields": [
+   {
+    "label": "Distance (km)",
+    "default": 14.0
+   },
+   {
+    "label": "Stride length (m)",
+    "default": 0.75
+   }
+  ],
+  "expr": "a*1000/b"
+ },
+ {
+  "name": "Summit temperature drop",
+  "unit": "\u00b0C colder",
+  "fields": [
+   {
+    "label": "Ascent (m)",
+    "default": 650.0
+   },
+   {
+    "label": "Lapse rate (\u00b0C/1000m)",
+    "default": 6.5
+   }
+  ],
+  "expr": "a/1000*b"
+ },
+ {
+  "name": "Food weight to carry",
+  "unit": "g",
+  "fields": [
+   {
+    "label": "Hours hiking",
+    "default": 4.5
+   },
+   {
+    "label": "Food per hour (g)",
+    "default": 70.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Turnaround time",
+  "unit": "hour (24h)",
+  "fields": [
+   {
+    "label": "Start hour (e.g. 9.0)",
+    "default": 9.0
+   },
+   {
+    "label": "Total planned (h)",
+    "default": 5.0
+   },
+   {
+    "label": "Outward share (%)",
+    "default": 55.0
+   }
+  ],
+  "expr": "a+b*c/100"
+ }
+]
